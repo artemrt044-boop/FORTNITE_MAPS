@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fortnite Pro Hub</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: linear-gradient(135deg, #020617, #1e3a8a);
+            color: white;
+            text-align: center;
+        }
+
+        h1, h2 {
+            text-shadow: 0 0 10px cyan;
+        }
+
+        .section {
+            margin: 30px 0;
+        }
+
+        .box {
+            background: #1e293b;
+            padding: 15px;
+            margin: 10px auto;
+            width: 350px;
+            border-radius: 12px;
+            box-shadow: 0 0 10px cyan;
+        }
+
+        iframe {
+            border-radius: 10px;
+            margin-top: 10px;
+        }
+
+        button {
+            margin-top: 5px;
+            padding: 6px 12px;
+            border: none;
+            border-radius: 8px;
+            background: cyan;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>🔥 Fortnite Pro Hub</h1>
+
+<!-- MAPS -->
+<div class="section">
+    <h2>🗺️ Battle Royale Map (Chests + Bosses)</h2>
+
+    <iframe
+            src="https://fortnite.gg/island?show=chests,bosses"
+            width="90%" height="400">
+    </iframe>
+
+    <h2>⚡ Reload Map</h2>
+
+    <iframe
+            src="https://fortnite.gg/"
+            width="90%" height="400">
+    </iframe>
+</div>
+
+<!-- PRO SETTINGS -->
+<div class="section">
+    <h2>⚙️ Pro Settings</h2>
+
+    <div class="box">
+        <h3>Clix</h3>
+        <p>DPI: 800</p>
+        <p>Sens: ~8%</p>
+        <p>Build/Edit: 2.0x</p>
+    </div>
+
+    <div class="box">
+        <h3>Peterbot</h3>
+        <p>DPI: 800</p>
+        <p>Low sens (precision)</p>
+        <p>Focus: piece control</p>
+    </div>
+
+    <div class="box">
+        <h3>Khanada</h3>
+        <p>DPI: 800</p>
+        <p>Sens: ~7%</p>
+        <p>Aim-focused gameplay</p>
+    </div>
+
+</div>
+
+<!-- PRACTICE MAPS -->
+<div class="section">
+    <h2>🔥 Practice Maps (KBM + Controller)</h2>
+
+    <div class="box">
+        <p id="m1">8022-6842-4965 (Aim Trainer)</p>
+        <button onclick="copy('m1')">Copy</button>
+    </div>
+
+    <div class="box">
+        <p id="m2">5866-8252-4604 (Edit Course)</p>
+        <button onclick="copy('m2')">Copy</button>
+    </div>
+
+    <div class="box">
+        <p id="m3">6818-9760-6633 (Piece Control)</p>
+        <button onclick="copy('m3')">Copy</button>
+    </div>
+
+    <div class="box">
+        <p id="m4">1137-7520-8936 (Box Fights)</p>
+        <button onclick="copy('m4')">Copy</button>
+    </div>
+
+    <div class="box">
+        <p id="m5">0980-9811-5971 (Freebuild)</p>
+        <button onclick="copy('m5')">Copy</button>
+    </div>
+
+</div>
+
+<!-- CONTROLLER MAPS -->
+<div class="section">
+    <h2>🎮 Controller Practice</h2>
+
+    <div class="box">
+        <p id="c1">1234-5678-9012 (Aim Assist Practice)</p>
+        <button onclick="copy('c1')">Copy</button>
+    </div>
+
+    <div class="box">
+        <p id="c2">1579-8962-0458 (Piece Control Controller)</p>
+        <button onclick="copy('c2')">Copy</button>
+    </div>
+
+</div>
+
+<!-- ROUTINE -->
+<div class="section">
+    <h2>📅 Pro Routine</h2>
+
+    <div class="box">
+        <p>🎯 Aim – 15 min</p>
+        <p>✏️ Edits – 15 min</p>
+        <p>🧱 Piece Control – 20 min</p>
+        <p>⚔️ Fights – 30 min</p>
+        <p>🏝️ Battle Royale – 3 games</p>
+        <p>⚡ Reload – 3 games</p>
+    </div>
+
+</div>
+
+<script>
+    function copy(id) {
+        let text = document.getElementById(id).innerText;
+        navigator.clipboard.writeText(text);
+        alert("Copied: " + text);
+    }
+</script>
+
+</body>
+</html>
